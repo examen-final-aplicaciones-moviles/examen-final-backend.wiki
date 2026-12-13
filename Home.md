@@ -28,8 +28,6 @@ FlorApp es una plataforma web educativa que busca revalorizar la flora nativa de
 - [Diagramas](https://github.com/1Adevelopers/moduloweb/wiki/Diagramas)
 - [Requerimientos Funcionales y No Funcionales](https://github.com/1Adevelopers/moduloweb/wiki/Requerimientos-Funcionales-y-No-Funcionales)
 - [Historias de Usuario](https://github.com/1Adevelopers/moduloweb/wiki/Historias-de-Usuario)
-- [Sprint 1](https://github.com/1Adevelopers/moduloweb/wiki/Sprint-1)
-- [Sprint 2](https://github.com/1Adevelopers/moduloweb/wiki/Sprint-2)
 
 
 > Proyecto académico — Instituto Superior Politécnico Córdoba (ISPC) — Cohorte 2026.
