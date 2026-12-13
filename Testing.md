@@ -35,7 +35,7 @@ Se verificaron los mecanismos de protección de rutas, gestión de secretos (`JW
 ## Registro de seguridad (`security.log`)
 * Se verificó la existencia de `security.log` en el backend, registrando intentos de acceso denegado por login fallido.
 * Por buenas prácticas de privacidad y seguridad, en la documentación se describe el comportamiento del log sin exponer contraseñas, tokens ni datos sensibles.
-<img width="1474" height="632" alt="security_log" src="https://github.com/user-attachments/assets/a1b87aae-c09f-472a-9951-a9911bf3c55b" />
+<img width="1474"  alt="security_log" src="https://github.com/user-attachments/assets/a1b87aae-c09f-472a-9951-a9911bf3c55b" />
 
 * **Evidencia / Capturas (Google Drive):** [Enlace a captura de `security.log` en Drive]
 
